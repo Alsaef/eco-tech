@@ -1,0 +1,58 @@
+[
+  {
+    "id": 1,
+    "product_name": "iPhone 16",
+    "brand_name": "Apple",
+    "price_estimate": "$699 (USD)",
+    "image":"https://i.ibb.co.com/Myx7LQHp/download-4.jpg",
+    "description": "Teal/Blue-green iPhone with vertical dual-camera layout and matte finish.",
+    "device_info": {
+      "display": "6.1-inch Super Retina XDR",
+      "processor": "A18 Bionic Chip",
+      "camera": "48MP Main Fusion Camera",
+      "special_features": "Action Button and Camera Control"
+    }
+  },
+  {
+    "id": 2,
+    "product_name": "HP Laptop 14-dq Series",
+    "brand_name": "HP",
+    "price_estimate": "$349 (USD)",
+    "image":"https://i.ibb.co.com/MyrvvCdZ/download-2.jpg",
+    "description": "Silver laptop showing the keyboard and Windows 11 desktop wallpaper.",
+    "device_info": {
+      "display": "14-inch HD Micro-edge",
+      "processor": "Intel Core i3 / i5 (12th Gen)",
+      "ram": "8GB DDR4",
+      "storage": "256GB SSD"
+    }
+  },
+  {
+    "id": 3,
+    "product_name": "MacBook Air M1",
+    "brand_name": "Apple",
+    "image":"https://i.ibb.co.com/Fkd1DnN8/download-1.jpg",
+    "price_estimate": "$649 - $699 (USD)",
+    "description": "Space Gray sleek laptop with the classic Apple logo on the lid.",
+    "device_info": {
+      "display": "13.3-inch Retina Display",
+      "processor": "Apple M1 Chip",
+      "battery_life": "Up to 18 hours",
+      "design": "Fanless, silent operation"
+    }
+  },
+  {
+    "id": 4,
+    "product_name": "Redmi 13",
+    "brand_name": "Xiaomi",
+    "price_estimate": "$150 (USD)",
+    "image":"https://i.ibb.co.com/zhnDZYRp/download-3.jpg",
+    "description": "Light blue/lavender smartphone with a large circular camera module on the back.",
+    "device_info": {
+      "display": "6.79-inch FHD+ 90Hz",
+      "processor": "MediaTek Helio G91-Ultra",
+      "camera": "108MP Main Camera",
+      "battery": "5030mAh with 33W charging"
+    }
+  }
+]
